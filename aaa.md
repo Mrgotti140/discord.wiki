@@ -1,0 +1,1 @@
+![git remote add origin https://github.com/Mrgotti140/discord.git git push -u origin master](git remote add origin https://github.com/Mrgotti140/discord.git git push -u origin master)
