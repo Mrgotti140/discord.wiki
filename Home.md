@@ -1,0 +1,1 @@
+![](https://www.google.fr/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjE8Oim17rYAhUR-6QKHZlEDB0QjRwIBw&url=https%3A%2F%2Fwww.nautiljon.com%2Fanimes%2Fnaruto%2Bshippuden.html&psig=AOvVaw280bNOfHixDDeRWrFeQUud&ust=1515030695063903)Welcome to the discord wiki!
